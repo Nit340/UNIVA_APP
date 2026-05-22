@@ -6,7 +6,7 @@ part of 'noauth_provider.dart';
 // RiverpodGenerator
 // **************************************************************************
 
-String _$noauthProviderHash() => r'5151e2320cd66b6921e34e5ca88c094198f2eea9';
+String _$noauthProviderHash() => r'2b35c7e859f5dc0632e588f651ee49370deb5375';
 
 /// See also [NoauthProvider].
 @ProviderFor(NoauthProvider)
